@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "offers": [
     {
       "market": "BİM",
@@ -104,66 +104,6 @@
       "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
       "kind": "price",
       "conditions": "Stok ve mağaza koşullarını kontrol edin."
-    },
-    {
-      "market": "Migros",
-      "product": "Ariste peynir ürünleri",
-      "category": "Süt ve kahvaltı",
-      "benefit": "75 TL indirim",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "source": "https://www.migros.com.tr/kahvalti-modu-acik-ariste-x-2eb3",
-      "conditions": "Seçili ürünlerde 400 TL ve üzeri; ödeme adımında kupon, kota sınırlı.",
-      "kind": "coupon",
-      "price": null
-    },
-    {
-      "market": "Migros",
-      "product": "La Vache Qui Rit peynir ürünleri",
-      "category": "Süt ve kahvaltı",
-      "benefit": "100 TL indirim",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "source": "https://www.migros.com.tr/kahvalti-modu-acik-la-vache-qui-rit-x-2eab",
-      "conditions": "Seçili ürünlerde 300 TL ve üzeri; ödeme adımında kupon, kota sınırlı.",
-      "kind": "coupon",
-      "price": null
-    },
-    {
-      "market": "Migros",
-      "product": "Activia yoğurt ürünleri",
-      "category": "Süt ve kahvaltı",
-      "benefit": "100 TL indirim",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "source": "https://www.migros.com.tr/kahvalti-modu-acik-activia-x-2ead",
-      "conditions": "Seçili ürünlerde 250 TL ve üzeri; ödeme adımında kupon, kota sınırlı.",
-      "kind": "coupon",
-      "price": null
-    },
-    {
-      "market": "Migros",
-      "product": "Kellogg's ürünleri",
-      "category": "Temel gıda",
-      "benefit": "50 TL indirim",
-      "start": "2026-12-10",
-      "end": "2026-12-13",
-      "source": "https://www.migros.com.tr/kelloggs-gunleri-x-2ea4",
-      "conditions": "Seçili ürünlerde 200 TL ve üzeri; ödeme adımında indirim, kota sınırlı.",
-      "kind": "coupon",
-      "price": null
-    },
-    {
-      "market": "Migros",
-      "product": "Colgate ve Palmolive ürünleri",
-      "category": "Kişisel bakım",
-      "benefit": "Ücretsiz teslimat",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "source": "https://www.migros.com.tr/colgate-palmolive-ile-ucretsiz-teslimat-x-2eb0",
-      "conditions": "Seçili ürünlerde 250 TL ve üzeri; ödeme adımında uygulanır, kota sınırlı.",
-      "kind": "coupon",
-      "price": null
     }
   ],
   "catalogs": [
@@ -201,10 +141,48 @@
       "start": "2026-12-12",
       "end": "2026-12-18",
       "source": "https://www.a101.com.tr/"
+    },
+    {
+      "market": "BİM",
+      "title": "18 Aralık aktüel ürünleri",
+      "start": "2026-12-18",
+      "end": null,
+      "source": "https://www.bim.com.tr/Categories/130/aktuel-urunler.aspx"
+    },
+    {
+      "market": "BİM",
+      "title": "20 Aralık aktüel ürünleri",
+      "start": "2026-12-20",
+      "end": null,
+      "source": "https://www.bim.com.tr/default?Bim_AktuelTarihKey=1731"
+    },
+    {
+      "market": "CarrefourSA",
+      "title": "1–16 Aralık market kataloğu",
+      "start": "2026-12-01",
+      "end": "2026-12-16",
+      "source": "https://www.carrefoursa.com/kampanyalar"
+    },
+    {
+      "market": "CarrefourSA",
+      "title": "3–16 Aralık market kataloğu",
+      "start": "2026-12-03",
+      "end": "2026-12-16",
+      "source": "https://www.carrefoursa.com/kampanyalar"
+    },
+    {
+      "market": "CarrefourSA",
+      "title": "Aralık Gurme market kataloğu",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "source": "https://www.carrefoursa.com/kampanyalar"
     }
   ],
   "notes": [
-    "Fiyatlar ve kampanyalar kaynak sayfalarda kontrol edilmiştir; stok ve bölge koşulları değişebilir.",
-    "A101 ve ŞOK için bu ilk aktarımda ürün fiyatı doğrulanmadığından katalog bağlantıları verilmiştir."
-  ]
+    "14 Aralık 2026 kontrolü: yeni ürün fiyatı doğrulanmadı; geçerli önceki fiyatlar korundu, süresi dolan 5 Migros kuponu kaldırıldı.",
+    "BİM ve CarrefourSA resmi tarihli katalogları eklendi; BİM aktüel bitiş tarihi resmi listede belirtilmedi.",
+    "A101, ŞOK, Migros, Tarım Kredi ve Metro için yeni resmi tarihli ürün fiyatı doğrulanamadı. Metro promosyon sayfasında tarihli katalog ve KDV/adet/kart koşulları doğrulanamadı: https://www.metro-tr.com/promosyonlar-ve-urunler",
+    "11 Aralık döviz ve altın alış değerleri kaynaklarla eşleşiyor; değişiklik yok."
+  ],
+  "checkedAt": "2026-12-14T01:06:17+03:00"
 }
