@@ -1,4 +1,4 @@
-const CACHE='yuvam-v1-9';
+const CACHE='yuvam-v1-10';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./rates.json'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('yuvam-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));
@@ -6,3 +6,5 @@ self.addEventListener('fetch',e=>{const req=e.request,url=new URL(req.url);if(re
 const nav=req.mode==='navigate',rates=url.pathname.endsWith('/rates.json'),index=nav&&(url.pathname===new URL('./',self.registration.scope).pathname||url.pathname===new URL('./index.html',self.registration.scope).pathname);
 if(url.pathname.endsWith('/feed.json')||nav&&!index)return;
 e.respondWith((async()=>{const c=await caches.open(CACHE);const key=index?new URL('./index.html',self.registration.scope):rates?new URL('./rates.json',self.registration.scope):req;try{const response=await fetch(req,(nav||rates)?{cache:'no-store'}:{});if(response.ok&&(index||rates)){try{await c.put(key,response.clone())}catch{}}return response}catch{return await c.match(key)||Response.error()}})())});
+self.addEventListener('push',event=>{let data={};try{data=event.data?.json()||{}}catch{}const tag=typeof data.tag==='string'&&/^yuvam-note-[a-f0-9-]{36}$/.test(data.tag)?data.tag:'yuvam-note';event.waitUntil(self.registration.showNotification('Yuvam',{body:'Eşinden yeni bir ortak not var.',icon:new URL('./icon-192.png',self.registration.scope).href,tag,data:{url:new URL('./?notes=1',self.registration.scope).href}}))});
+self.addEventListener('notificationclick',event=>{event.notification.close();event.waitUntil((async()=>{const target=new URL('./?notes=1',self.registration.scope).href;const clients=await self.clients.matchAll({type:'window',includeUncontrolled:true});for(const c of clients){if(c.url.startsWith(self.registration.scope)&&'focus' in c){try{await c.navigate(target);await c.focus();return}catch{}}}await self.clients.openWindow(target)})())});
