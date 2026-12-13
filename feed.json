@@ -104,6 +104,114 @@
       "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
       "kind": "price",
       "conditions": "Stok ve mağaza koşullarını kontrol edin."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Baldo pirinç",
+      "size": "2,5 kg",
+      "price": 299,
+      "category": "Temel gıda",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf",
+      "kind": "price",
+      "conditions": "KOOP Market; stoklarla sınırlı, mağazaya göre değişebilir."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Kuzey Balık dondurulmuş somon steak dilim",
+      "size": "500 g",
+      "price": 279,
+      "category": "Diğer",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf",
+      "kind": "price",
+      "conditions": "KOOP Market; stoklarla sınırlı, mağazaya göre değişebilir."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Tarsüt yarım yağlı tost peyniri",
+      "size": "1000 g",
+      "price": 329,
+      "category": "Süt ve kahvaltı",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf",
+      "kind": "price",
+      "conditions": "KOOP Market; stoklarla sınırlı, mağazaya göre değişebilir."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Tarım Kredi makarna çeşitleri",
+      "size": "500 g",
+      "price": 22.5,
+      "category": "Temel gıda",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf",
+      "kind": "price",
+      "conditions": "KOOP Market; stoklarla sınırlı, mağazaya göre değişebilir."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Anadolu domates salçası",
+      "size": "830 g",
+      "price": 59.9,
+      "category": "Temel gıda",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf",
+      "kind": "price",
+      "conditions": "KOOP Market; stoklarla sınırlı, mağazaya göre değişebilir."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Saklı Dem siyah çay",
+      "size": "1 kg",
+      "price": 265,
+      "category": "Temel gıda",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf",
+      "kind": "price",
+      "conditions": "KOOP Market; stoklarla sınırlı, mağazaya göre değişebilir."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Peros Matik çamaşır deterjanı",
+      "size": "10 kg",
+      "price": 429,
+      "category": "Temizlik",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf",
+      "kind": "price",
+      "conditions": "KOOP Market; stoklarla sınırlı, mağazaya göre değişebilir."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Domestos Dağ Esintisi Kar Beyazı",
+      "size": "2 x 750 ml",
+      "price": 149.9,
+      "category": "Temizlik",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf",
+      "kind": "price",
+      "conditions": "KOOP Market; stoklarla sınırlı, mağazaya göre değişebilir."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Yumoş Extra çeşitleri",
+      "size": "1440 ml",
+      "price": 219.9,
+      "category": "Temizlik",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf",
+      "kind": "price",
+      "conditions": "KOOP Market; stoklarla sınırlı, mağazaya göre değişebilir."
     }
   ],
   "catalogs": [
@@ -176,13 +284,19 @@
       "start": "2026-12-01",
       "end": "2026-12-31",
       "source": "https://www.carrefoursa.com/kampanyalar"
+    },
+    {
+      "market": "Tarım Kredi",
+      "title": "8–14 Aralık Kat Kat Fırsat",
+      "start": "2026-12-08",
+      "end": "2026-12-14",
+      "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf"
     }
   ],
   "notes": [
-    "14 Aralık 2026 kontrolü: yeni ürün fiyatı doğrulanmadı; geçerli önceki fiyatlar korundu, süresi dolan 5 Migros kuponu kaldırıldı.",
-    "BİM ve CarrefourSA resmi tarihli katalogları eklendi; BİM aktüel bitiş tarihi resmi listede belirtilmedi.",
-    "A101, ŞOK, Migros, Tarım Kredi ve Metro için yeni resmi tarihli ürün fiyatı doğrulanamadı. Metro promosyon sayfasında tarihli katalog ve KDV/adet/kart koşulları doğrulanamadı: https://www.metro-tr.com/promosyonlar-ve-urunler",
-    "11 Aralık döviz ve altın alış değerleri kaynaklarla eşleşiyor; değişiklik yok."
+    "14 Aralık 02:06 kontrolü: Tarım Kredi resmi kataloğundan 9 fiyat ve 1 katalog eklendi. Kampanya 14 Aralık dahil geçerli.",
+    "A101, BİM, ŞOK, Migros, CarrefourSA ve Metro resmi sayfaları kontrol edildi; bu kontrolde yeni tarihli ürün fiyatı eklenmedi. Metro için tarihli nihai fiyat ve kart/KDV koşulları doğrulanamadı.",
+    "11 Aralık döviz referansları değişmedi; altı değer için yeni ortak tarih doğrulanmadığından rates.json korundu."
   ],
-  "checkedAt": "2026-12-14T01:06:17+03:00"
+  "checkedAt": "2026-12-14T02:06:18+03:00"
 }
