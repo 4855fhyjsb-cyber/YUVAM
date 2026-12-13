@@ -1,1 +1,210 @@
-{"updated":null,"offers":[],"notes":[]}
+{
+  "updated": "2026-12-13",
+  "offers": [
+    {
+      "market": "BİM",
+      "product": "Efsane Buğday Unu",
+      "size": "5 kg",
+      "price": 134,
+      "oldPrice": 149,
+      "category": "Temel gıda",
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
+      "kind": "price",
+      "conditions": "Stok ve mağaza koşullarını kontrol edin."
+    },
+    {
+      "market": "BİM",
+      "product": "Efsane Yasemin Pirinç",
+      "size": "1 kg",
+      "price": 73.5,
+      "oldPrice": 87.5,
+      "category": "Temel gıda",
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
+      "kind": "price",
+      "conditions": "Stok ve mağaza koşullarını kontrol edin."
+    },
+    {
+      "market": "BİM",
+      "product": "Saban Pilavlık Bulgur",
+      "size": "1 kg",
+      "price": 33,
+      "oldPrice": 38,
+      "category": "Temel gıda",
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
+      "kind": "price",
+      "conditions": "Stok ve mağaza koşullarını kontrol edin."
+    },
+    {
+      "market": "BİM",
+      "product": "Saban Beyaz Nohut",
+      "size": "1 kg",
+      "price": 89,
+      "oldPrice": 99,
+      "category": "Temel gıda",
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
+      "kind": "price",
+      "conditions": "Stok ve mağaza koşullarını kontrol edin."
+    },
+    {
+      "market": "BİM",
+      "product": "Şafak Küp Şeker",
+      "size": "1 kg",
+      "price": 54.75,
+      "oldPrice": 70,
+      "category": "Temel gıda",
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
+      "kind": "price",
+      "conditions": "Stok ve mağaza koşullarını kontrol edin."
+    },
+    {
+      "market": "BİM",
+      "product": "Ekmecik Tam Buğday Ekmeği",
+      "size": "500 g",
+      "price": 62,
+      "oldPrice": 69,
+      "category": "Temel gıda",
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
+      "kind": "price",
+      "conditions": "Stok ve mağaza koşullarını kontrol edin."
+    },
+    {
+      "market": "BİM",
+      "product": "Doğuş Karadeniz Siyah Çay",
+      "size": "1 kg",
+      "price": 335,
+      "oldPrice": 379,
+      "category": "Temel gıda",
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
+      "kind": "price",
+      "conditions": "Stok ve mağaza koşullarını kontrol edin."
+    },
+    {
+      "market": "BİM",
+      "product": "Mehmet Efendi Türk Kahvesi",
+      "size": "100 g",
+      "price": 79.5,
+      "oldPrice": 110,
+      "category": "Temel gıda",
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
+      "kind": "price",
+      "conditions": "Stok ve mağaza koşullarını kontrol edin."
+    },
+    {
+      "market": "Migros",
+      "product": "Ariste peynir ürünleri",
+      "category": "Süt ve kahvaltı",
+      "benefit": "75 TL indirim",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "source": "https://www.migros.com.tr/kahvalti-modu-acik-ariste-x-2eb3",
+      "conditions": "Seçili ürünlerde 400 TL ve üzeri; ödeme adımında kupon, kota sınırlı.",
+      "kind": "coupon",
+      "price": null
+    },
+    {
+      "market": "Migros",
+      "product": "La Vache Qui Rit peynir ürünleri",
+      "category": "Süt ve kahvaltı",
+      "benefit": "100 TL indirim",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "source": "https://www.migros.com.tr/kahvalti-modu-acik-la-vache-qui-rit-x-2eab",
+      "conditions": "Seçili ürünlerde 300 TL ve üzeri; ödeme adımında kupon, kota sınırlı.",
+      "kind": "coupon",
+      "price": null
+    },
+    {
+      "market": "Migros",
+      "product": "Activia yoğurt ürünleri",
+      "category": "Süt ve kahvaltı",
+      "benefit": "100 TL indirim",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "source": "https://www.migros.com.tr/kahvalti-modu-acik-activia-x-2ead",
+      "conditions": "Seçili ürünlerde 250 TL ve üzeri; ödeme adımında kupon, kota sınırlı.",
+      "kind": "coupon",
+      "price": null
+    },
+    {
+      "market": "Migros",
+      "product": "Kellogg's ürünleri",
+      "category": "Temel gıda",
+      "benefit": "50 TL indirim",
+      "start": "2026-12-10",
+      "end": "2026-12-13",
+      "source": "https://www.migros.com.tr/kelloggs-gunleri-x-2ea4",
+      "conditions": "Seçili ürünlerde 200 TL ve üzeri; ödeme adımında indirim, kota sınırlı.",
+      "kind": "coupon",
+      "price": null
+    },
+    {
+      "market": "Migros",
+      "product": "Colgate ve Palmolive ürünleri",
+      "category": "Kişisel bakım",
+      "benefit": "Ücretsiz teslimat",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "source": "https://www.migros.com.tr/colgate-palmolive-ile-ucretsiz-teslimat-x-2eb0",
+      "conditions": "Seçili ürünlerde 250 TL ve üzeri; ödeme adımında uygulanır, kota sınırlı.",
+      "kind": "coupon",
+      "price": null
+    }
+  ],
+  "catalogs": [
+    {
+      "market": "BİM",
+      "title": "12–18 Aralık indirimleri",
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1"
+    },
+    {
+      "market": "BİM",
+      "title": "15 Aralık aktüel ürünleri",
+      "start": "2026-12-15",
+      "end": null,
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1731&top=1"
+    },
+    {
+      "market": "ŞOK",
+      "title": "9–15 Aralık haftanın fırsatları",
+      "start": "2026-12-09",
+      "end": "2026-12-15",
+      "source": "https://kurumsal.sokmarket.com.tr/tr/firsatlar"
+    },
+    {
+      "market": "ŞOK",
+      "title": "Aralık boyunca 2025 fiyatları kampanyası",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "source": "https://kurumsal.sokmarket.com.tr/tr/firsatlar"
+    },
+    {
+      "market": "A101",
+      "title": "12–18 Aralık katalogları",
+      "start": "2026-12-12",
+      "end": "2026-12-18",
+      "source": "https://www.a101.com.tr/"
+    }
+  ],
+  "notes": [
+    "Fiyatlar ve kampanyalar kaynak sayfalarda kontrol edilmiştir; stok ve bölge koşulları değişebilir.",
+    "A101 ve ŞOK için bu ilk aktarımda ürün fiyatı doğrulanmadığından katalog bağlantıları verilmiştir."
+  ]
+}
