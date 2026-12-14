@@ -94,5 +94,27 @@ body.chatlayout96.chatkeyboard96 .toast{bottom:auto;top:calc(var(--chat-top96,0p
 #v9NotesList .photo918{width:min(180px,47vw)}
 .notesCard918 .chatjump96{min-height:28px;font-size:10px;padding:4px 8px;border-radius:9px;background:var(--ink);color:var(--paper);opacity:.9}
 .recipeControls922{display:flex;gap:6px;margin:7px 0 9px}.recipeControls922 button{min-height:36px;padding:6px 10px;font-size:12px}.recipeControls922 button:first-child{flex:1}.recipeEmpty922{font-size:12px;padding:12px 6px}
-</style></head><body><main><header><img src="icon-180.png" alt="Yuvam"><strong>yuvam.</strong><small class="appversion">v0.9.22</small><span id="v97HeaderSync" class="headerSync97" aria-label="Eşitleme durumu"></span><button class="secondary" data-go="profile" aria-label="Ayarlar">⚙</button></header><div id="app"></div></main><nav class="nav" id="nav" aria-label="Ana menü"></nav><div id="toast" class="toast" hidden role="status"></div><script src="app-0922.js"></script><!-- V0.9 deployment retry 2026-12-14 -->
+
+/* Compact audio: play / waveform / speed on a single horizontal track. */
+.voice921{display:grid;grid-template-columns:36px minmax(0,1fr) 36px;grid-template-rows:36px auto;column-gap:7px;row-gap:2px;align-items:center}
+.voicePlay921{grid-column:1;grid-row:1}
+.voiceMain921{grid-column:2;grid-row:1;width:100%;min-width:0;align-self:center}
+.voiceSpeed921{grid-column:3;grid-row:1;justify-self:center;display:grid;place-items:center;width:36px;height:36px;min-width:36px;min-height:36px;padding:0!important;box-sizing:border-box;border-radius:10px}
+.voiceTimes921{grid-column:1/-1;grid-row:2;line-height:1.2;margin:0;min-height:12px}
+#v9NotesList .voiceBubble923{padding:3px 7px 4px!important}
+#v9NotesList .voiceBubble923 .audio918{width:min(202px,54vw);margin-right:17px;max-width:calc(100% - 17px)}
+#v9NotesList .voiceBubble923 .noteTop918{margin-bottom:0!important}
+#v9NotesList .voice921{grid-template-columns:34px minmax(0,1fr) 32px;grid-template-rows:34px auto;column-gap:5px;row-gap:1px;padding:0!important}
+#v9NotesList .voicePlay921{width:34px;height:34px;min-width:34px;min-height:34px}
+#v9NotesList .voicePlay921 svg{width:16px;height:16px}
+#v9NotesList .voiceSpeed921{width:32px;height:32px;min-width:32px;min-height:32px;font-size:10px;border-radius:9px}
+#v9NotesList .voiceWave921,#v9NotesList .voiceWave921 svg{height:15px!important}
+#v9NotesList .voiceSeek921{top:50%!important;transform:translateY(-50%);height:34px!important;min-height:34px!important}
+#v9NotesList .voiceTimes921{font-size:10px;line-height:1.15;margin:0;min-height:12px}
+#v9NotesList .voiceBubble923:has(.voice921) .voiceTimes921{padding-right:85px;box-sizing:border-box}
+#v9NotesList .voiceBubble923:has(.voice921) .noteMeta918{position:absolute;right:7px;bottom:4px;white-space:nowrap;max-width:80px;font-size:9px;line-height:1.2}
+#v9NotesList .voiceBubble923:has(.voice921) .noteMeta918 time{overflow:hidden;text-overflow:ellipsis}
+#v9NotesList .voiceBubble923 .noteMenu918{right:1px;top:1px}
+@media(max-width:350px){#v9NotesList .voiceBubble923:has(.voice921) .noteMeta918{position:static;max-width:none}#v9NotesList .voiceBubble923:has(.voice921) .voiceTimes921{padding-right:0}}
+</style></head><body><main><header><img src="icon-180.png" alt="Yuvam"><strong>yuvam.</strong><small class="appversion">v0.9.23</small><span id="v97HeaderSync" class="headerSync97" aria-label="Eşitleme durumu"></span><button class="secondary" data-go="profile" aria-label="Ayarlar">⚙</button></header><div id="app"></div></main><nav class="nav" id="nav" aria-label="Ana menü"></nav><div id="toast" class="toast" hidden role="status"></div><script src="app-0923.js"></script><!-- V0.9 deployment retry 2026-12-14 -->
 </body></html>
