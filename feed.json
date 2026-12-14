@@ -335,9 +335,8 @@
     }
   ],
   "notes": [
-    "14 Aralık kontrolü: Migros 14–15 Aralık çikolata Money kampanyası resmi sayfada doğrulandı.",
-    "BİM, ŞOK ve Tarım Kredi resmi sayfaları kontrol edildi; mevcut geçerli kayıtlar korundu. BİM ilave ürünlerinde geçerlilik dönemi kesinleştirilemedi. A101 afiş içeriği ve CarrefourSA yeni tarihli ürün koşulları doğrulanamadı. Metro resmi promosyon sayfasında mağazaya göre değişen fiyatlar var; tarihli katalog, KDV ve kart koşulları kesinleştirilemedi.",
-    "TCMB 11 Aralık alış kurları doğrulandı; yeni ortak tarihli altı değer doğrulanamadığı için kur dosyası korundu."
+    "14 Aralık 11:06 kontrolü: yedi marketin resmi sayfaları incelendi. BİM, ŞOK ve Tarım Kredi mevcut tarihli kampanyaları devam ediyor. Yeni ürün fiyatı ve katalog eklenmedi; A101 afiş detayları, Migros ve CarrefourSA yeni kampanya koşulları, Metro tarihli katalog ve KDV/kart şartları tam doğrulanamadı.",
+    "TCMB güncel XML erişilemedi; 14 Aralık altın verileriyle aynı tarihli TCMB alış kurları doğrulanamadığından 11 Aralık kur dosyası korundu."
   ],
-  "checkedAt": "2026-12-14T07:06:48.817Z"
+  "checkedAt": "2026-12-14T11:06:16+03:00"
 }
