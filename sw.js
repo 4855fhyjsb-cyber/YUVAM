@@ -1,4 +1,4 @@
-const CACHE='yuvam-v1-35';
+const CACHE='yuvam-v1-36';
 const ASSETS=['./','./index.html','./app-0920.js','./manifest.webmanifest','./icon-180.png','./icon-192.png','./icon-512.png','./rates.json'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(ASSETS.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(k=>k.startsWith('yuvam-')&&k!==CACHE).map(k=>caches.delete(k)));await self.clients.claim()})()));
