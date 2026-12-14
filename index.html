@@ -64,5 +64,35 @@ body.chatlayout96.chatkeyboard96 .toast{bottom:auto;top:calc(var(--chat-top96,0p
 .recipeIntro920{font-size:11px;color:var(--muted);margin:6px 0 10px}.recipeCard920{padding:11px 10px;margin:9px 0;border:1px solid var(--line);border-radius:12px;background:var(--bg)}.recipeHead920{align-items:center;gap:8px;margin-bottom:8px}.recipeHead920 .food911{width:34px;height:34px;flex-shrink:0;font-size:20px}.recipeHead920 .grow strong{font-size:15px;display:block}.recipeHead920 small{display:block;font-size:10px;color:var(--muted);margin-top:2px}.recipeIngredients920{border-top:1px solid var(--line);padding-top:4px}.recipeIngredient920{display:flex;align-items:baseline;justify-content:space-between;gap:6px;padding:4px 0;font-size:12px}.recipeIngredient920 span{flex:1;min-width:0;overflow-wrap:anywhere}.recipeIngredient920 small{font-size:10px;color:var(--muted);text-align:right}.recipeIngredient920 .missing920{color:#b84c4c}body.dark .recipeIngredient920 .missing920{color:#ffaaa4}.recipeHow920{font-size:12px;line-height:1.45;padding:7px 0}.recipeHow920 p{margin:4px 0 7px}.recipeCard920>button{font-size:12px;min-height:36px;width:100%;color:var(--ink);border-color:var(--line)}.clearMeal920{color:#b84c4c!important;font-size:12px}body.dark .clearMeal920{color:#ffa7a1!important}
 
 .voice921{display:flex;align-items:center;gap:8px;width:100%;min-width:0;padding:5px 0;color:inherit}.voicePlay921{display:grid;place-items:center;background:transparent;color:inherit;border:1px solid currentColor;border-radius:50%;width:34px;height:34px;min-height:34px;padding:0;flex-shrink:0}.voiceMain921{position:relative;min-width:0;flex:1}.voiceWave921{height:32px;display:flex;align-items:center;overflow:hidden;pointer-events:none}.voiceWave921 svg{display:block}.voiceWave921>span{display:block;height:3px;width:100%;background:linear-gradient(to right,currentColor var(--played921,0%),#8887 var(--played921,0%));border-radius:2px}.voiceSeek921{position:absolute!important;inset:0 0 auto!important;width:100%!important;height:32px!important;min-height:32px!important;margin:0!important;padding:0!important;opacity:0;cursor:pointer}.voiceSeek921:focus-visible{opacity:.8}.voiceTimes921{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:10px;margin-top:1px}.voiceSpeed921{color:inherit;background:transparent;border:1px solid currentColor;padding:2px 5px;min-height:22px;border-radius:10px;font-size:10px}.audio918 audio[hidden],#v917Preview audio[hidden],#v921BackupPlayer audio[hidden]{display:none!important}.pending921{opacity:.7}.pending921 .noteMeta918 button{color:inherit;font-size:10px;min-height:22px;padding:2px}
-</style></head><body><main><header><img src="icon-180.png" alt="Yuvam"><strong>yuvam.</strong><small class="appversion">v0.9.21</small><span id="v97HeaderSync" class="headerSync97" aria-label="Eşitleme durumu"></span><button class="secondary" data-go="profile" aria-label="Ayarlar">⚙</button></header><div id="app"></div></main><nav class="nav" id="nav" aria-label="Ana menü"></nav><div id="toast" class="toast" hidden role="status"></div><script src="app-0921.js"></script><!-- V0.9 deployment retry 2026-12-14 -->
+
+/* Compact chat, without changing audio or delivery behavior. */
+#v9NotesList .noteBubble918{position:relative;padding:5px 8px 4px!important;margin:3px 0 3px auto!important;min-width:65px;border-radius:11px 11px 3px 11px;font-size:13px;line-height:1.27}
+#v9NotesList .partner918{margin:3px auto 3px 0!important;border-radius:11px 11px 11px 3px}
+#v9NotesList .noteTop918{min-height:0!important;margin:0!important;padding:0!important;display:block;line-height:1}
+#v9NotesList .own918 .noteTop918{height:0}
+#v9NotesList .partner918 .noteTop918{min-height:12px!important;padding-right:22px!important;margin-bottom:2px!important}
+#v9NotesList .noteTop918 small{font-size:9px;line-height:1.05}
+#v9NotesList .noteMenu918{position:absolute;right:3px;top:2px;margin:0!important;padding:0!important;border:0;background:none;z-index:1}
+#v9NotesList .noteMenu918 summary{width:24px;min-width:24px;height:24px;min-height:24px;padding:0!important;margin:0!important;line-height:1}
+#v9NotesList .noteMenu918 summary svg{width:13px;height:13px}
+#v9NotesList .noteMenu918[open]{z-index:4}
+#v9NotesList .noteActions918{position:absolute;right:0;top:24px;min-width:96px;display:grid;gap:0;padding:3px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;box-shadow:0 3px 9px #0003}
+#v9NotesList .noteActions918 button{min-height:30px;padding:4px 7px!important;text-align:left}
+#v9NotesList .own918 .noteText918{padding-right:19px}
+#v9NotesList .own918 .mediaInline918{margin-right:16px}
+#v9NotesList .noteMeta918{font-size:9px;line-height:1.05;margin:2px 0 0!important;padding:0!important;gap:4px}
+#v9NotesList .quote915{margin:2px 0;padding:3px 5px;font-size:11px}
+#v9NotesList .audio918{width:min(190px,49vw)}
+#v9NotesList .voice921{gap:5px;padding:1px 0!important}
+#v9NotesList .voicePlay921{width:29px;height:29px;min-width:29px;min-height:29px;padding:0!important}
+#v9NotesList .voicePlay921 svg{width:15px;height:15px}
+#v9NotesList .voiceWave921,#v9NotesList .voiceWave921 svg{height:21px!important}
+#v9NotesList .voiceSeek921{height:24px!important;min-height:24px!important}
+#v9NotesList .voiceTimes921{font-size:9px;line-height:1;margin:0;gap:4px}
+#v9NotesList .voiceSpeed921{font-size:9px;min-height:24px;height:24px;padding:1px 4px!important;border-radius:8px}
+#v9NotesList .audioOpen918{min-height:30px;padding:2px!important;font-size:11px}
+#v9NotesList .photo918{width:min(180px,47vw)}
+.notesCard918 .chatjump96{min-height:28px;font-size:10px;padding:4px 8px;border-radius:9px;background:var(--ink);color:var(--paper);opacity:.9}
+.recipeControls922{display:flex;gap:6px;margin:7px 0 9px}.recipeControls922 button{min-height:36px;padding:6px 10px;font-size:12px}.recipeControls922 button:first-child{flex:1}.recipeEmpty922{font-size:12px;padding:12px 6px}
+</style></head><body><main><header><img src="icon-180.png" alt="Yuvam"><strong>yuvam.</strong><small class="appversion">v0.9.22</small><span id="v97HeaderSync" class="headerSync97" aria-label="Eşitleme durumu"></span><button class="secondary" data-go="profile" aria-label="Ayarlar">⚙</button></header><div id="app"></div></main><nav class="nav" id="nav" aria-label="Ana menü"></nav><div id="toast" class="toast" hidden role="status"></div><script src="app-0922.js"></script><!-- V0.9 deployment retry 2026-12-14 -->
 </body></html>
