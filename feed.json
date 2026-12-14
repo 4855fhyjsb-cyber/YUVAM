@@ -212,6 +212,19 @@
       "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf",
       "kind": "price",
       "conditions": "KOOP Market; stoklarla sınırlı, mağazaya göre değişebilir."
+    },
+    {
+      "market": "Migros",
+      "product": "Çikolata ve çikolata kaplamalı barlar",
+      "size": "Aynı üründen 2 adet",
+      "price": null,
+      "category": "Diğer",
+      "start": "2026-12-14",
+      "end": "2026-12-15",
+      "source": "https://www.migros.com.tr/cikolata-ve-cikolata-kaplamali-barlarda-2-ode-1i-money-iade-l-bbcd691",
+      "kind": "coupon",
+      "benefit": "İkinci ürünün bedeli Money iade",
+      "conditions": "Kayıtlı Money veya Money Bonus kart; en fazla 5.000 Money; Migroskop ve Migros markalı ürünler hariç; kazanılan Money 31 Ocak 2027'ye kadar kullanılabilir; stoklarla sınırlı."
     }
   ],
   "catalogs": [
@@ -322,9 +335,9 @@
     }
   ],
   "notes": [
-    "14 Aralık kontrolü: A101 ve BİM resmi sayfalarında 4 yeni tarihli katalog eklendi; bitiş tarihleri açıklanmadığı için boş bırakıldı.",
-    "ŞOK ve Tarım Kredi mevcut tarihli kampanyaları korundu. Migros, CarrefourSA ve Metro için yeni doğrulanmış fiyat/koşul bulunamadı; Metro kart ve KDV koşulları doğrulanamadı. Yeni ürün fiyatı eklenmedi.",
-    "11 Aralık tarihli altı döviz/altın alış referansı tekrar doğrulandı, değişmedi."
+    "14 Aralık kontrolü: Migros 14–15 Aralık çikolata Money kampanyası resmi sayfada doğrulandı.",
+    "BİM, ŞOK ve Tarım Kredi resmi sayfaları kontrol edildi; mevcut geçerli kayıtlar korundu. BİM ilave ürünlerinde geçerlilik dönemi kesinleştirilemedi. A101 afiş içeriği ve CarrefourSA yeni tarihli ürün koşulları doğrulanamadı. Metro resmi promosyon sayfasında mağazaya göre değişen fiyatlar var; tarihli katalog, KDV ve kart koşulları kesinleştirilemedi.",
+    "TCMB 11 Aralık alış kurları doğrulandı; yeni ortak tarihli altı değer doğrulanamadığı için kur dosyası korundu."
   ],
-  "checkedAt": "2026-12-14T00:06:56.827Z"
+  "checkedAt": "2026-12-14T07:06:48.817Z"
 }
