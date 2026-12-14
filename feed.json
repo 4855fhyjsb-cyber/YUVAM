@@ -335,8 +335,8 @@
     }
   ],
   "notes": [
-    "14 Aralık 16:06 kontrolü: ŞOK 9–15 ve 1–31 Aralık katalogları resmi sayfada mevcut. A101, BİM, Migros, CarrefourSA ve Metro resmi sayfaları kontrol edildi; yeni tarihli fiyat ve koşullar yeterince doğrulanmadı. Tarım Kredi kampanya sayfasına erişilemedi. Metro tarihli katalog ve KDV/kart şartları doğrulanamadı. Mevcut geçerli kayıtlar korundu.",
-    "14 Aralık TCMB XML erişilemedi; ikincil kur kaynakları farklı değerler gösterdi. Tarihli altın alış verileri bulundu ancak ortak tarihli kur seti yeterince doğrulanmadığından önceki kur dosyası korundu."
+    "14 Aralık 22:06 kontrolü: A101, BİM, ŞOK, Migros, CarrefourSA ve Metro resmi sayfaları incelendi. BİM ve ŞOK mevcut katalog tarihleri görüldü; yeni ürün fiyatlarının kampanya dönemleri ve Metro KDV/kart koşulları doğrulanamadı. Tarım Kredi kampanya sayfasına erişilemedi. Mevcut geçerli kayıtlar korundu.",
+    "14 Aralık TCMB XML erişilemedi; aynı tarihli altı alış değeri doğrulanamadığından 11 Aralık kur dosyası korundu."
   ],
-  "checkedAt": "2026-12-14T16:06:16+03:00"
+  "checkedAt": "2026-12-14T22:06:16+03:00"
 }
