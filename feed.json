@@ -291,12 +291,40 @@
       "start": "2026-12-08",
       "end": "2026-12-14",
       "source": "https://www.tkkoop.com.tr/assets/images/kampanya/08-14-aralik-kat-kat-firsat_1796383051.pdf"
+    },
+    {
+      "market": "A101",
+      "title": "17 Aralık Aldın Aldın",
+      "start": "2026-12-17",
+      "end": null,
+      "source": "https://www.a101.com.tr/aldin-aldin-gelecek-hafta-brosuru"
+    },
+    {
+      "market": "BİM",
+      "title": "22 Aralık aktüel ürünleri",
+      "start": "2026-12-22",
+      "end": null,
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1737&top=1"
+    },
+    {
+      "market": "BİM",
+      "title": "16 Aralık eve teslim",
+      "start": "2026-12-16",
+      "end": null,
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1732&top=1"
+    },
+    {
+      "market": "BİM",
+      "title": "23 Aralık eve teslim",
+      "start": "2026-12-23",
+      "end": null,
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1738&top=1"
     }
   ],
   "notes": [
-    "14 Aralık 02:06 kontrolü: Tarım Kredi resmi kataloğundan 9 fiyat ve 1 katalog eklendi. Kampanya 14 Aralık dahil geçerli.",
-    "A101, BİM, ŞOK, Migros, CarrefourSA ve Metro resmi sayfaları kontrol edildi; bu kontrolde yeni tarihli ürün fiyatı eklenmedi. Metro için tarihli nihai fiyat ve kart/KDV koşulları doğrulanamadı.",
-    "11 Aralık döviz referansları değişmedi; altı değer için yeni ortak tarih doğrulanmadığından rates.json korundu."
+    "14 Aralık kontrolü: A101 ve BİM resmi sayfalarında 4 yeni tarihli katalog eklendi; bitiş tarihleri açıklanmadığı için boş bırakıldı.",
+    "ŞOK ve Tarım Kredi mevcut tarihli kampanyaları korundu. Migros, CarrefourSA ve Metro için yeni doğrulanmış fiyat/koşul bulunamadı; Metro kart ve KDV koşulları doğrulanamadı. Yeni ürün fiyatı eklenmedi.",
+    "11 Aralık tarihli altı döviz/altın alış referansı tekrar doğrulandı, değişmedi."
   ],
-  "checkedAt": "2026-12-14T02:06:18+03:00"
+  "checkedAt": "2026-12-14T00:06:56.827Z"
 }
