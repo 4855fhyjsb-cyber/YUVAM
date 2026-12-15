@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "values": {
-    "USD": 51.0188,
-    "EUR": 55.1968,
-    "GBP": 65.9611,
-    "GOLD24": 6151,
-    "GOLD22": 5610,
-    "QUARTER": 9999
+    "USD": 51.1632,
+    "EUR": 54.9301,
+    "GBP": 65.543,
+    "GOLD24": 6111,
+    "GOLD22": 5573,
+    "QUARTER": 9933
   },
   "sources": [
     {
-      "title": "TCMB gösterge alış kurları (arşiv)",
-      "url": "https://starsal.com/doviz/arsiv/2026/12/11/"
+      "title": "TCMB gösterge döviz alış kurları, 15 Aralık 2026 (e-Devlet)",
+      "url": "https://www.turkiye.gov.tr/doviz-kurlari?v=1.0.20"
     },
     {
-      "title": "Serbest piyasa altın kapanış alış fiyatları",
-      "url": "https://www.serbestdoviz.com/arsiv/gun/2026-12-11"
+      "title": "15 Aralık 2026 serbest piyasa has altın, 22 ayar bilezik ve çeyrek altın alış referansları",
+      "url": "https://www.serbestdoviz.com/arsiv/gun/2026-12-15"
     }
   ]
 }
