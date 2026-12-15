@@ -117,6 +117,102 @@
       "kind": "coupon",
       "benefit": "İkinci ürünün bedeli Money iade",
       "conditions": "Kayıtlı Money veya Money Bonus kart; en fazla 5.000 Money; Migroskop ve Migros markalı ürünler hariç; kazanılan Money 31 Ocak 2027'ye kadar kullanılabilir; stoklarla sınırlı."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Pakmaya Magnolia Puding",
+      "size": "125 g",
+      "price": 33.9,
+      "category": "Diğer",
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "source": "https://www.tkkoop.com.tr/haftalik-kampanyalar/pastacilik-gunleri",
+      "kind": "price",
+      "conditions": "Ayrıntılı kampanya koşulları doğrulanamadı; mağazadan kontrol edin."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Birye Yağlı Gevrek",
+      "size": "500 g",
+      "price": 79.9,
+      "category": "Diğer",
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "source": "https://www.tkkoop.com.tr/haftalik-kampanyalar/pastacilik-gunleri",
+      "kind": "price",
+      "conditions": "Ayrıntılı kampanya koşulları doğrulanamadı; mağazadan kontrol edin."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Shazel Classic",
+      "size": "100 g",
+      "price": 89,
+      "category": "Temel gıda",
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "source": "https://www.tkkoop.com.tr/haftalik-kampanyalar/pastacilik-gunleri",
+      "kind": "price",
+      "conditions": "Ayrıntılı kampanya koşulları doğrulanamadı; mağazadan kontrol edin."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Pol's Freeze Fresh Çilek",
+      "size": "15 g",
+      "price": 93.5,
+      "category": "Meyve ve sebze",
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "source": "https://www.tkkoop.com.tr/haftalik-kampanyalar/pastacilik-gunleri",
+      "kind": "price",
+      "conditions": "Ayrıntılı kampanya koşulları doğrulanamadı; mağazadan kontrol edin."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "BEK Çikolatalı Pasta",
+      "size": "600 g",
+      "price": 299.9,
+      "category": "Diğer",
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "source": "https://www.tkkoop.com.tr/haftalik-kampanyalar/pastacilik-gunleri",
+      "kind": "price",
+      "conditions": "Ayrıntılı kampanya koşulları doğrulanamadı; mağazadan kontrol edin."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Sütaş Labne",
+      "size": "700 g",
+      "price": 179,
+      "category": "Süt ve kahvaltı",
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "source": "https://www.tkkoop.com.tr/haftalik-kampanyalar/pastacilik-gunleri",
+      "kind": "price",
+      "conditions": "Ayrıntılı kampanya koşulları doğrulanamadı; mağazadan kontrol edin."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Allvex Karton Tabak",
+      "size": "10 adet",
+      "price": 19.9,
+      "category": "Ev",
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "source": "https://www.tkkoop.com.tr/haftalik-kampanyalar/pastacilik-gunleri",
+      "kind": "price",
+      "conditions": "Ayrıntılı kampanya koşulları doğrulanamadı; mağazadan kontrol edin."
+    },
+    {
+      "market": "Tarım Kredi",
+      "product": "Papilla Ragnar Krep Tava",
+      "size": "25 cm",
+      "price": 329.9,
+      "category": "Ev",
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "source": "https://www.tkkoop.com.tr/haftalik-kampanyalar/pastacilik-gunleri",
+      "kind": "price",
+      "conditions": "Ayrıntılı kampanya koşulları doğrulanamadı; mağazadan kontrol edin."
     }
   ],
   "catalogs": [
@@ -217,11 +313,17 @@
       "start": "2026-12-23",
       "end": null,
       "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1738&top=1"
+    },
+    {
+      "market": "Tarım Kredi",
+      "title": "15–21 Aralık Pastacılık Günleri",
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "source": "https://www.tkkoop.com.tr/haftalik-kampanyalar/pastacilik-gunleri"
     }
   ],
   "notes": [
-    "15 Aralık kontrolü: A101, BİM, ŞOK, Migros, CarrefourSA ve Metro resmi sayfaları incelendi. Yeni tarihli fiyat ve koşullar doğrulanamadı; Tarım Kredi yeni kataloğu bulunamadı. Metro fiyatları mağazaya göre değişebilir; KDV ve kart koşulları doğrulanamadı. Süresi dolan Tarım Kredi kayıtları kaldırıldı.",
-    "14 Aralık TCMB XML erişilemedi; aynı tarihli altı alış değeri doğrulanamadığından 11 Aralık kur dosyası korundu."
+    "15 Aralık akşam kontrolü: Tarım Kredi resmi kampanya arama indeksinde tarihli fiyatlar bulundu; detay sayfası doğrudan erişim hatası verdi. Diğer altı markette yeni tam tarihli fiyat doğrulanmadı. Metro katalog tarihleri, KDV ve kart şartları doğrulanamadı."
   ],
-  "checkedAt": "2026-12-15T09:06:16+03:00"
+  "checkedAt": "2026-12-15T17:06:16+03:00"
 }
