@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "offers": [
     {
       "market": "BİM",
@@ -104,19 +104,6 @@
       "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx?Bim_AktuelTarihKey=1736&top=1",
       "kind": "price",
       "conditions": "Stok ve mağaza koşullarını kontrol edin."
-    },
-    {
-      "market": "Migros",
-      "product": "Çikolata ve çikolata kaplamalı barlar",
-      "size": "Aynı üründen 2 adet",
-      "price": null,
-      "category": "Diğer",
-      "start": "2026-12-14",
-      "end": "2026-12-15",
-      "source": "https://www.migros.com.tr/cikolata-ve-cikolata-kaplamali-barlarda-2-ode-1i-money-iade-l-bbcd691",
-      "kind": "coupon",
-      "benefit": "İkinci ürünün bedeli Money iade",
-      "conditions": "Kayıtlı Money veya Money Bonus kart; en fazla 5.000 Money; Migroskop ve Migros markalı ürünler hariç; kazanılan Money 31 Ocak 2027'ye kadar kullanılabilir; stoklarla sınırlı."
     },
     {
       "market": "Tarım Kredi",
@@ -232,13 +219,6 @@
     },
     {
       "market": "ŞOK",
-      "title": "9–15 Aralık haftanın fırsatları",
-      "start": "2026-12-09",
-      "end": "2026-12-15",
-      "source": "https://kurumsal.sokmarket.com.tr/tr/firsatlar"
-    },
-    {
-      "market": "ŞOK",
       "title": "Aralık boyunca 2025 fiyatları kampanyası",
       "start": "2026-12-01",
       "end": "2026-12-31",
@@ -320,10 +300,17 @@
       "start": "2026-12-15",
       "end": "2026-12-21",
       "source": "https://www.tkkoop.com.tr/haftalik-kampanyalar/pastacilik-gunleri"
+    },
+    {
+      "market": "ŞOK",
+      "title": "16 Aralık–5 Ocak haftanın fırsatları",
+      "start": "2026-12-16",
+      "end": "2027-01-05",
+      "source": "https://kurumsal.sokmarket.com.tr/tr/firsatlar"
     }
   ],
   "notes": [
-    "15 Aralık akşam kontrolü: Tarım Kredi resmi kampanya arama indeksinde tarihli fiyatlar bulundu; detay sayfası doğrudan erişim hatası verdi. Diğer altı markette yeni tam tarihli fiyat doğrulanmadı. Metro katalog tarihleri, KDV ve kart şartları doğrulanamadı."
+    "16 Aralık 2026 sabah kontrolü: ŞOK resmi sayfasında 16 Aralık–5 Ocak katalog dönemi doğrulandı; katalog içindeki ürünlerin geçerlilik süreleri farklı olabilir. A101 ve CarrefourSA mevcut katalog tarihleri görüldü. Tarım Kredi mevcut kampanyası görüldü; yeni ürünlerin tam gramajı doğrulanmadı. BİM ve Migros için yeni tarihli fiyat doğrulanmadı. Metro resmi promosyon sayfası kontrol edildi; tarihli katalog, nihai fiyat, KDV ve kart koşulları doğrulanamadı."
   ],
   "checkedAt": "2026-12-15T17:06:16+03:00"
 }
