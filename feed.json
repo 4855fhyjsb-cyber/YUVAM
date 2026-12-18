@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "offers": [
     {
       "market": "BİM",
@@ -247,20 +247,6 @@
     },
     {
       "market": "CarrefourSA",
-      "title": "1–16 Aralık market kataloğu",
-      "start": "2026-12-01",
-      "end": "2026-12-16",
-      "source": "https://www.carrefoursa.com/kampanyalar"
-    },
-    {
-      "market": "CarrefourSA",
-      "title": "3–16 Aralık market kataloğu",
-      "start": "2026-12-03",
-      "end": "2026-12-16",
-      "source": "https://www.carrefoursa.com/kampanyalar"
-    },
-    {
-      "market": "CarrefourSA",
       "title": "Aralık Gurme market kataloğu",
       "start": "2026-12-01",
       "end": "2026-12-31",
@@ -307,10 +293,32 @@
       "start": "2026-12-16",
       "end": "2027-01-05",
       "source": "https://kurumsal.sokmarket.com.tr/tr/firsatlar"
+    },
+    {
+      "market": "BİM",
+      "title": "25 Aralık aktüel afişleri",
+      "start": "2026-12-25",
+      "end": null,
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx"
+    },
+    {
+      "market": "BİM",
+      "title": "27 Aralık aktüel afişleri",
+      "start": "2026-12-27",
+      "end": null,
+      "source": "https://www.bim.com.tr/Categories/100/aktuel-urunler.aspx"
+    },
+    {
+      "market": "CarrefourSA",
+      "title": "17 Aralık–4 Ocak market katalogları",
+      "start": "2026-12-17",
+      "end": "2027-01-04",
+      "source": "https://www.carrefoursa.com/kampanyalar"
     }
   ],
   "notes": [
-    "16 Aralık 2026 sabah kontrolü: ŞOK resmi sayfasında 16 Aralık–5 Ocak katalog dönemi doğrulandı; katalog içindeki ürünlerin geçerlilik süreleri farklı olabilir. A101 ve CarrefourSA mevcut katalog tarihleri görüldü. Tarım Kredi mevcut kampanyası görüldü; yeni ürünlerin tam gramajı doğrulanmadı. BİM ve Migros için yeni tarihli fiyat doğrulanmadı. Metro resmi promosyon sayfası kontrol edildi; tarihli katalog, nihai fiyat, KDV ve kart koşulları doğrulanamadı."
+    "16 Aralık 2026 sabah kontrolü: ŞOK resmi sayfasında 16 Aralık–5 Ocak katalog dönemi doğrulandı; katalog içindeki ürünlerin geçerlilik süreleri farklı olabilir. A101 ve CarrefourSA mevcut katalog tarihleri görüldü. Tarım Kredi mevcut kampanyası görüldü; yeni ürünlerin tam gramajı doğrulanmadı. BİM ve Migros için yeni tarihli fiyat doğrulanmadı. Metro resmi promosyon sayfası kontrol edildi; tarihli katalog, nihai fiyat, KDV ve kart koşulları doğrulanamadı.",
+    "18 Aralık 2026: BİM ve CarrefourSA resmi katalog tarihleri doğrulandı. A101, ŞOK, Migros ve Tarım Kredi için yeni tam fiyat kayıtları doğrulanamadı. Metro resmi promosyon sayfasında mağazaya göre farklılık belirtiliyor; tarihli katalog, KDV dahil nihai fiyat ve kart koşulları doğrulanamadı. TCMB 17 Aralık XML erişilemedi; önceki kur dosyası korundu."
   ],
   "checkedAt": "2026-12-15T17:06:16+03:00"
 }
